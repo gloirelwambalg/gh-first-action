@@ -23,4 +23,5 @@ jobs:
         run: ls -la
 
       - name: Install dependencies
+        working-directory: ./app
         run: npm install
